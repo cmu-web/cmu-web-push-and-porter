@@ -6,6 +6,6 @@
     "build": "node scripts/build.mjs"
   },
   "devDependencies": {
-    "@cmu-web/kilt": "0.8.24"
+    "@cmu-web/kilt": "0.8.30"
   }
 }
